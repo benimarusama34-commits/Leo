@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Video</title>
+    <link rel="stylesheet" href="Visual.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="Index.html" class="logo">MyPortfolio.</a>
+
+            <ul class="nav-links">
+                <li><a href="Index.html">Home</a></li>
+                <li><a href="Biodata.html">Biodata</a></li>
+                <li><a href="Portfolio.html">Portfolio</a></li>
+                <li><a href="Video.html" class="active">My Video</a></li>
+                <li><a href="Comments.html">Comments</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Video Page -->
+    <main class="page-content video-page">
+
+        <div class="section-heading">
+            <p class="greeting">MULTIMEDIA SHOWCASE</p>
+            <h1>My Video</h1>
+
+            <p class="section-description">
+                Welcome to my video showcase. This section features
+                a video that reflects my creativity, interests or
+                multimedia work.
+            </p>
+        </div>
+
+        <!-- Video Container -->
+        <!-- Video Portfolio -->
+<section class="video-gallery">
+
+    <div class="video-grid">
+
+        <!-- Video 1 -->
+        <article class="video-project" data-video="0" tabindex="0" role="button" aria-label="Play video project 1">
+
+            <div class="video-thumbnail">
+                <img src="Image/Video1.png" alt="Video project 1 thumbnail">
+                <div class="play-icon">▶</div>
+            </div>
+
+            <div class="video-info">
+                <h2>Video Project 1</h2>
+                <p>A video editing project showcasing my editing skills.</p>
+
+                <div class="project-tags">
+                    <span>Video Editing</span>
+                    <span>Transitions</span>
+                    <span>Visual Effects</span>
+                </div>
+            </div>
+
+        </article>
+
+        <!-- Video 2 -->
+        <article class="video-project" data-video="1" tabindex="0" role="button" aria-label="Play video project 2">
+
+            <div class="video-thumbnail">
+                <img src="Image/Video2.png" alt="Video project 2 thumbnail">
+                <div class="play-icon">▶</div>
+            </div>
+
+            <div class="video-info">
+                <h2>Video Project 2</h2>
+                <p>A video editing project showcasing my editing skills.</p>
+
+                <div class="project-tags">
+                   <span>Video Editing</span>
+                   <span>Transitions</span>
+                   <span>Visual Effects</span>
+                </div>
+            </div>
+
+        </article>
+
+        <!-- Video 3 -->
+        <article class="video-project" data-video="2" tabindex="0" role="button" aria-label="Play video project 3">
+
+            <div class="video-thumbnail">
+                <img src="Image/Video3.png" alt="Video project 3 thumbnail">
+                <div class="play-icon">▶</div>
+            </div>
+
+            <div class="video-info">
+                <h2>Video Project 3</h2>
+                <p>A video rendered from Blender.</p>
+
+                <div class="project-tags">
+                    <span>Blender</span>
+                    <span>Animation</span>
+                    <span>Creative Work</span>
+                </div>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+    </main>
+
+    <!-- Video Popup -->
+<div id="video-modal" class="video-modal">
+
+    <div class="video-modal-content">
+
+        <button id="video-close" class="video-close">&times;</button>
+
+        <h2 id="video-title">Video Player</h2>
+
+        <video id="video-player" controls preload="metadata">
+            Your browser does not support video playback.
+        </video>
+
+    </div>
+
+</div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Personal Portfolio. All Rights Reserved.</p>
+    </footer>
+
+<!-- Interactive Website Mascot -->
+
+<div id="character-box" tabindex="0" role="button" aria-label="Click to interact with the website mascot">
+
+    <div id="speech-bubble">Hi there!</div>
+
+    <div id="character">
+        <div class="eye"></div>
+        <div class="eye"></div>
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

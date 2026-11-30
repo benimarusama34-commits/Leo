@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="Visual.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="Index.html" class="logo">MyPortfolio.</a>
+
+            <ul class="nav-links">
+                <li><a href="Index.html">Home</a></li>
+                <li><a href="Biodata.html">Biodata</a></li>
+                <li><a href="Portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="Video.html">My Video</a></li>
+                <li><a href="Comments.html">Comments</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Portfolio Page -->
+    <main class="page-content portfolio-page">
+
+        <div class="section-heading">
+            <p class="greeting">MY CREATIVE JOURNEY</p>
+            <h1>My Portfolio</h1>
+            <p class="section-description">
+                A collection of projects, assignments and creative work
+                that reflects my learning journey and interests.
+            </p>
+        </div>
+
+        <!-- Project Gallery -->
+        <section class="project-grid">
+
+            <!-- Project 1 -->
+            <article class="project-card" data-gallery="nabau" tabindex="0" role="button" aria-label="View Augmented Reality gallery">
+
+                <div class="project-image">
+                    <img src="Image/AR1.png"
+                         alt="Augmented reality project">
+                </div>
+
+                <div class="project-info">
+                    <span class="project-category">Augmented Reality</span>
+
+                    <h2>Interactive AR</h2>
+
+                    <p>
+                        Blending the physical and digital worlds through real-time, user-driven Augmented Reality experiences.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>AR</span>
+                        <span>3D Models</span>
+                        <span>MindAR</span>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card" data-gallery="environment" tabindex="0" role="button" aria-label="View 3D Environment gallery">
+
+                <div class="project-image">
+                    <img src="Image/A1.png"
+                         alt="Blender 3D modelling project">
+                </div>
+
+                <div class="project-info">
+                    <span class="project-category">3D Modelling</span>
+
+                    <h2>3D Environment Design</h2>
+
+                    <p>
+                        A 3D environment created using Blender.
+                        This project explores modelling, object placement,
+                        materials, lighting and scene composition.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Blender</span>
+                        <span>Modelling</span>
+                        <span>Design</span>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card" data-gallery="Computer Graphics" tabindex="0" role="button" aria-label="View Computer Graphics Project gallery">
+
+                <div class="project-image">
+                    <img src="Image/B1.png"
+                         alt="Computer Graphics screenshot">
+                </div>
+
+                <div class="project-info">
+                    <span class="project-category">Computer Graphics</span>
+
+                    <h2>2D Graphics</h2>
+
+                    <p>
+                       Crafting clean, engaging illustrations, layouts, and visual assets designed to communicate ideas effectively.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>OpenGL</span>
+                        <span>2D Graphics</span>
+                        <span>Rendering</span>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- Project 4 -->
+            <article class="project-card" data-gallery="creative" tabindex="0" role="button" aria-label="View Digital Creative Work gallery">
+
+                <div class="project-image">
+                    <img src="Image/C1.png"
+                         alt="Video Production">
+                </div>
+
+                <div class="project-info">
+                    <span class="project-category">Video Production</span>
+
+                    <h2>Video Editing</h2>
+
+                    <p>
+                    Transforming raw footage into compelling visual stories through pacing, color grading, sound design, and seamless editing.
+                    </p>
+
+                    <div class="project-tags">
+                       <span>Video Editing</span>
+                       <span>Transitions</span>
+                       <span>Visual Effects</span>
+                    </div>
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- Project Image Gallery Popup -->
+<div id="gallery-modal" class="gallery-modal" aria-hidden="true">
+
+    <div class="gallery-content">
+
+        <button id="gallery-close" class="gallery-close" aria-label="Close gallery">&times;</button>
+
+        <h2 id="gallery-title">Project Gallery</h2>
+
+        <div class="gallery-view">
+            <button id="gallery-prev" aria-label="Previous image">&#10094;</button>
+
+            <img id="gallery-image" src="" alt="Project gallery image">
+
+            <button id="gallery-next" aria-label="Next image">&#10095;</button>
+        </div>
+
+        <p id="gallery-counter"></p>
+
+    </div>
+
+</div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Personal Portfolio. All Rights Reserved.</p>
+    </footer>
+
+<!-- Interactive Website Mascot -->
+
+<div id="character-box" tabindex="0" role="button" aria-label="Click to interact with the website mascot">
+
+    <div id="speech-bubble">Hi there!</div>
+
+    <div id="character">
+        <div class="eye"></div>
+        <div class="eye"></div>
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
